@@ -18,6 +18,22 @@ Sistemin veri depolama katmanı için **PostgreSQL 18** seçilmiştir. Sorgulama
 | **`students`** | Öğrenci kimlik bilgilerini saklar. | **1:N** (Öğrenci -> Not) |
 | **`grades`** | Akademik başarı verilerini tutar. | **N:1** (Not -> Öğrenci) |
 
+## 🧪 Veri Yönetimi ve Test Dataseti
+### Sistemin Text-to-SQL (Doğal Dil -> SQL) dönüşümünü doğrulamak amacıyla bir test veri seti oluşturulmuştur.
+
+### Test Senaryosu: Farklı sınıflar (Sayısal/Sözel) ve farklı derslerden (Matematik, Fizik vb.) alınan örnek notlar sisteme işlenmiştir.
+
+### Doğrulama: JOIN işlemleri gerektiren "12-B sınıfındaki öğrencilerin notlarını getir" gibi sorgular pgAdmin üzerinde başarıyla test edilmiştir.
+
+## ⚙️ Teknik Bilgiler
+* ### Port: 5432
+
+* ### Veritabanı Aracı: pgAdmin 4
+
+* ### ORM: Spring Data JPA (Hibernate) - ddl-auto: update
+
+* ### Güvenlik: application.properties dosyası .gitignore ile korunmaktadır.
+
 ### 2. Veritabanı Şeması (SQL)
 Proje ana dizinindeki `database/init.sql` dosyasında yer alan yapı:
 
